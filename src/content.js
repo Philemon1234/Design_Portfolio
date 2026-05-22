@@ -82,6 +82,6 @@ export const experienceItems = [
 
 export const socialLinks = [
   { label: 'GitHub', href: 'https://github.com/Philemon1234' },
-  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/ntivuguruzwa-philemon-9259b933a/' },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/philemon-ntivuguruzwa-9259b933a/' },
   { label: 'WhatsApp', href: 'https://wa.me/256707434218' },
 ]
