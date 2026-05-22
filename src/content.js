@@ -1,131 +1,82 @@
 export const navItems = [
   { label: 'About', href: '#about' },
+  { label: 'Services', href: '#services' },
+  { label: 'Portfolio', href: '#portfolio' },
   { label: 'Experience', href: '#experience' },
-  { label: 'Skills', href: '#skills' },
-  { label: 'Projects', href: '#projects' },
-  { label: 'Certificates', href: '#certificates' },
   { label: 'Contact', href: '#contact' },
 ]
 
-export const aboutStats = [
-  { value: '3+', label: 'Years Experience' },
-  { value: '20+', label: 'Projects Finished' },
-  { value: '18+', label: 'Tools Mastered' },
-]
-
-export const aboutHighlights = [
+export const services = [
   {
-    title: 'Frontend polish',
-    body: 'Motion with restraint, responsive hierarchy, and interfaces that feel intentional.',
+    title: 'Graphic Design',
+    summary: 'Brand systems, flyers, posters, campaign visuals, social media graphics, and polished presentation layouts.',
   },
   {
-    title: 'Backend reliability',
-    body: 'Typed APIs, durable data flows, and systems that stay calm under pressure.',
+    title: 'Digital Marketing',
+    summary: 'Social content planning, digital advertising support, brand communication, and audience-ready campaign assets.',
   },
   {
-    title: 'AI integration',
-    body: 'Useful model-assisted product features grounded in real customer outcomes.',
+    title: 'WordPress Websites',
+    summary: 'Responsive WordPress pages, content updates, landing pages, website maintenance, and CMS-friendly layouts.',
+  },
+  {
+    title: 'Digital Production',
+    summary: 'Photo editing, short-form video edits, web content formatting, and light frontend implementation when needed.',
   },
 ]
 
-export const journeyItems = [
+export const skillGroups = [
   {
-    title: 'Software Development',
+    title: 'Design',
+    items: ['Canva', 'Adobe Photoshop', 'Figma', 'Brand Identity', 'Social Media Graphics', 'Photo Editing'],
+  },
+  {
+    title: 'Marketing',
+    items: ['Digital Marketing', 'Digital Advertising', 'Brand Communication', 'Content Creation', 'Campaign Graphics'],
+  },
+  {
+    title: 'Web',
+    items: ['WordPress', 'HTML5', 'CSS3', 'JavaScript', 'Git & GitHub', 'Responsive Design'],
+  },
+  {
+    title: 'Tools',
+    items: ['CapCut', 'Premiere Pro', 'After Effects', 'ChatGPT', 'GitHub Copilot', 'Codex AI'],
+  },
+]
+
+export const experienceItems = [
+  {
+    role: 'Software Development',
     company: 'Refactory Academy',
-    period: 'Sep 2025 - Apr 2026',
-    side: 'right',
+    period: 'September 2025 - April 2026',
+    mode: 'Hybrid',
     bullets: [
-      'Contributed to building an AI-powered chatbot system for Old Mutual Uganda, focused on automating customer interactions.',
-      'Developed frontend and backend components using React, Node.js, and Express.',
-      'Worked within a structured team environment following modern software development practices.',
-      'Applied AI concepts including LLM integration and RAG-based approaches for intelligent system responses.',
+      'I contributed to an AI-powered chatbot system for Old Mutual Uganda focused on improving customer communication.',
+      'I supported user-friendly digital interfaces and content layouts for chatbot-related workflows.',
+      'I worked with a team to design clear, structured, and easy-to-use digital experiences.',
     ],
   },
   {
-    title: 'Web Development',
+    role: 'Web Development',
     company: 'Era92',
-    period: 'Mar 2023 - Mar 2024',
-    side: 'left',
+    period: 'March 2023 - March 2024',
+    mode: 'Part-time',
     bullets: [
-      'Contributed to building and updating web-focused applications for client and internal projects.',
-      'Developed and maintained websites using WordPress, HTML, CSS, and JavaScript.',
-      'Collaborated with designers and developers to deliver clean, responsive, and user-friendly interfaces.',
-      'Performed website maintenance, troubleshooting, and performance optimization.',
+      'I created and updated website content for client and internal digital projects.',
+      'I designed and maintained responsive web pages using WordPress, HTML, CSS, and JavaScript.',
+      'I collaborated with designers and developers to deliver visually appealing, user-friendly interfaces.',
     ],
   },
   {
-    title: 'WordPress Developer',
+    role: 'WordPress Developer',
     company: 'Laybrotech',
-    period: 'Feb 2025 - Jun 2025',
-    side: 'right',
+    period: 'February 2025 - June 2025',
+    mode: 'Hybrid',
     bullets: [
-      'Developed and deployed high-performance WordPress websites tailored to client needs.',
-      'Maintained and troubleshot live websites for reliability and continuous improvement.',
-      'Turned UI/UX designs into responsive and functional web pages.',
+      'I designed and deployed professional WordPress websites tailored to client needs.',
+      'I converted UI/UX designs into responsive and functional web pages.',
+      'I created and edited digital content for websites and online platforms.',
     ],
-  },
-]
-
-export const stackItems = [
-  'HTML5',
-  'CSS3',
-  'Tailwind CSS',
-  'JavaScript',
-  'React',
-  'Node.js',
-  'Express.js',
-  'PostgreSQL',
-  'WordPress',
-  'Large Language Models',
-  'Retrieval-Augmented Generation',
-  'Git & GitHub',
-  'ChatGPT',
-  'GitHub Copilot',
-  'Codex AI',
-  'Figma',
-  'Canva',
-  'Adobe Photoshop',
-]
-
-export const projectItems = [
-  {
-    title: 'Old Mutual AI Chatbot',
-    subtitle: 'Automating customer interactions with AI',
-    description:
-      'An AI-powered chatbot system developed during software development training at Refactory Academy.',
-    tags: ['React', 'Node.js', 'Express', 'LLM', 'RAG'],
-    liveUrl: 'http://64.227.60.150/',
-    role: 'Software Development Contributor',
-    timeline: 'Refactory Academy',
-    overview:
-      'This project focused on using AI to support customer interactions for Old Mutual Uganda. The work combined frontend interfaces, backend components, and intelligent response patterns powered by LLM and RAG concepts.',
-    highlights: [
-      'Contributed to an AI-powered chatbot experience for automated customer support.',
-      'Built frontend and backend components using React, Node.js, and Express.',
-      'Applied LLM integration and retrieval-augmented generation concepts for smarter responses.',
-    ],
-    outcome:
-      'The project strengthened practical experience in AI-powered systems, team collaboration, and scalable user-centered software development.',
-  },
-  {
-    title: 'YUFAT',
-    subtitle: 'Digital platform for youth empowerment through skills, innovation, and opportunity.',
-    description:
-      'A responsive, mission-driven platform built to support YUFAT\'s youth empowerment work through digital skills, mentorship, and innovation.',
-    tags: ['WordPress', 'HTML', 'CSS', 'JavaScript'],
-    liveUrl: 'https://yufat.org/',
-    role: 'Web Designer / Web Developer',
-    timeline: 'YUFAT',
-    focus: 'Youth Empowerment Platform',
-    overview:
-      'This project involved designing and building a modern digital experience for YUFAT, a youth-focused initiative empowering communities through digital skills training, mentorship, and innovation. The goal was to create a clear, engaging, and mission-driven online presence that communicates impact, programs, and opportunities for education, jobs, and entrepreneurship.',
-    highlights: [
-      'Created a responsive online presence for a youth-focused community initiative.',
-      'Presented YUFAT\'s mission, programs, and opportunities in a clear portfolio-ready experience.',
-      'Supported visibility for digital skills training, mentorship, innovation, and inclusion.',
-    ],
-    outcome:
-      'The platform helps communicate YUFAT\'s mission, showcase programs, and strengthen its visibility as a space for digital-skills empowerment and community opportunity.',
   },
 ]
 
